@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Нина Эндиниани</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      display: grid;
+      grid-template-columns: 30% 70%;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    aside {
+      background: #f1f5f9;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    aside img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ccc;
+    }
+
+    aside h1 {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    aside p {
+      font-size: 0.95rem;
+      text-align: center;
+      color: #555;
+    }
+
+    aside a {
+      display: block;
+      margin: 0.3rem 0;
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    main h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    main p {
+      line-height: 1.5;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+      }
+
+      aside {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <img src="assets/nina-placeholder.png" alt="Нина Эндиниани">
+    <h1>Нина Эндиниани</h1>
+    <p>участница летней школы Linux & HTML</p>
+    <a href="mailto:nina069@din.ge">📧 nina069@din.ge</a>
+    <a href="https://github.com/avtotrainer/nina" target="_blank">💻 GitHub</a>
+    <a href="https://avtotrainer.github.io/nina" target="_blank">🌐 Website</a>
+  </aside>
+  <main>
+    <h2>Обо мне</h2>
+    <p>
+      Привет! Меня зовут Нина Эндиниани. Я участвовала в летней школе, где познакомилась с Linux, HTML и основами веб-разработки. Это мой первый веб-сайт, созданный с нуля — с использованием HTML5 и CSS Grid.
+    </p>
+    <p style="margin-top: 1rem;">
+      В будущем я планирую изучить JavaScript, создать интерактивные проекты и продолжить развиваться в сфере технологий.
+    </p>
+  </main>
+</body>
+</html>
